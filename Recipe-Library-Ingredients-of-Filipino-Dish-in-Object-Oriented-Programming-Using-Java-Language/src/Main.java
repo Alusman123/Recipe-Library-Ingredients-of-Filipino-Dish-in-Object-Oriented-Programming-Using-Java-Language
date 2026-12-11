@@ -22,3 +22,12 @@ public class Main {
             System.out.println("[4] EXIT");
             System.out.println("========================================");
             System.out.print("Enter your choice: ");
+             String choice = input.nextLine();
+
+            switch (choice) {
+
+                case "1":
+                    addRecipe();
+                    break;
+
+                case "2":
