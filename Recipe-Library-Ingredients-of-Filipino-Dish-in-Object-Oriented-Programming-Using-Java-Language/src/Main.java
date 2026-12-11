@@ -31,3 +31,26 @@ public class Main {
                     break;
 
                 case "2":
+                 viewRecipes();
+                    break;
+
+                case "3":
+                    clearScreen();
+                    break;
+
+                case "4":
+                    System.out.println();
+                    System.out.println("========================================");
+                    System.out.println("   THANK YOU FOR USING RECIPE LIBRARY!");
+                    System.out.println("========================================");
+                    running = false;
+                    break;
+
+                default:
+                    System.out.println("Invalid choice! Try again.");
+                    break;
+            }
+        }
+
+        input.close();
+    }
