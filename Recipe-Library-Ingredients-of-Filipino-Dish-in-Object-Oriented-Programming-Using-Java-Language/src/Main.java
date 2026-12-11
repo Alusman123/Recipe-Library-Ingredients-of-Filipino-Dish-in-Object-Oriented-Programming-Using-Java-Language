@@ -10,7 +10,7 @@ public class Main {
         boolean running = true;
 
         while (running) {
-               System.out.println();
+            System.out.println();
             System.out.println("========================================");
             System.out.println("    RECIPE LIBRARY OF FILIPINO DISHES");
             System.out.println("========================================");
@@ -22,7 +22,7 @@ public class Main {
             System.out.println("[4] EXIT");
             System.out.println("========================================");
             System.out.print("Enter your choice: ");
-             String choice = input.nextLine();
+            String choice = input.nextLine();
 
             switch (choice) {
 
@@ -31,7 +31,7 @@ public class Main {
                     break;
 
                 case "2":
-                 viewRecipes();
+                    viewRecipes();
                     break;
 
                 case "3":
@@ -70,3 +70,18 @@ public static void addRecipe() {
 
         if (dishName.isEmpty() || ingredientName.isEmpty()) {
             System.out.println("Please fill in all fields!");
+             return;
+        }
+
+        Recipe recipe = new FilipinoDish(dishName);
+
+        Ingredient ingredient =
+                new Ingredient(ingredientName, "1 Serving");
+
+        recipe.addIngredient(ingredient);
+
+        library.addRecipe(recipe);
+
+        System.out.println();
+        System.out.println("Recipe Added Successfully!");
+    }
