@@ -54,3 +54,19 @@ public class Main {
 
         input.close();
     }
+
+public static void addRecipe() {
+
+        System.out.println();
+        System.out.println("========================================");
+        System.out.println("              ADD RECIPE");
+        System.out.println("========================================");
+
+        System.out.print("Enter Dish Name: ");
+        String dishName = input.nextLine().trim();
+
+        System.out.print("Enter Ingredient: ");
+        String ingredientName = input.nextLine().trim();
+
+        if (dishName.isEmpty() || ingredientName.isEmpty()) {
+            System.out.println("Please fill in all fields!");
