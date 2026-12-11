@@ -10,6 +10,7 @@ public class Main {
         boolean running = true;
 
         while (running) {
+
             System.out.println();
             System.out.println("========================================");
             System.out.println("    RECIPE LIBRARY OF FILIPINO DISHES");
@@ -22,6 +23,7 @@ public class Main {
             System.out.println("[4] EXIT");
             System.out.println("========================================");
             System.out.print("Enter your choice: ");
+
             String choice = input.nextLine();
 
             switch (choice) {
@@ -95,4 +97,12 @@ public class Main {
         System.out.println(library.getRecipesText());
     }
 
-public static void clearScreen() {
+    public static void clearScreen() {
+
+        for (int i = 0; i < 40; i++) {
+            System.out.println();
+        }
+
+        System.out.println("Screen Cleared Successfully!");
+    }
+}
