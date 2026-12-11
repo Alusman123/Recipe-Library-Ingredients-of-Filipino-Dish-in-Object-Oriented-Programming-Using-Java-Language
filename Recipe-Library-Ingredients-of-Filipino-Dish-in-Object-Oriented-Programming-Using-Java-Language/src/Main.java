@@ -55,7 +55,7 @@ public class Main {
         input.close();
     }
 
-public static void addRecipe() {
+    public static void addRecipe() {
 
         System.out.println();
         System.out.println("========================================");
@@ -70,13 +70,12 @@ public static void addRecipe() {
 
         if (dishName.isEmpty() || ingredientName.isEmpty()) {
             System.out.println("Please fill in all fields!");
-             return;
+            return;
         }
 
         Recipe recipe = new FilipinoDish(dishName);
 
-        Ingredient ingredient =
-                new Ingredient(ingredientName, "1 Serving");
+        Ingredient ingredient = new Ingredient(ingredientName, "1 Serving");
 
         recipe.addIngredient(ingredient);
 
@@ -85,3 +84,15 @@ public static void addRecipe() {
         System.out.println();
         System.out.println("Recipe Added Successfully!");
     }
+
+    public static void viewRecipes() {
+
+        System.out.println();
+        System.out.println("========================================");
+        System.out.println("             RECIPE RECORDS");
+        System.out.println("========================================");
+
+        System.out.println(library.getRecipesText());
+    }
+
+public static void clearScreen() {
