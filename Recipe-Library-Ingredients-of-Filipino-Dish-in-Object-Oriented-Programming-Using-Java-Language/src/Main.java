@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class Main {
+
+    static Scanner input = new Scanner(System.in);
+    static RecipeLibrary library = new RecipeLibrary();
+
+    public static void main(String[] args) {
+
+        boolean running = true;
+
+        while (running) {
+               System.out.println();
+            System.out.println("========================================");
+            System.out.println("    RECIPE LIBRARY OF FILIPINO DISHES");
+            System.out.println("========================================");
+            System.out.println("              MAIN MENU");
+            System.out.println("----------------------------------------");
+            System.out.println("[1] ADD RECIPE");
+            System.out.println("[2] VIEW RECIPES");
+            System.out.println("[3] CLEAR SCREEN");
+            System.out.println("[4] EXIT");
+            System.out.println("========================================");
+            System.out.print("Enter your choice: ");
